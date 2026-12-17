@@ -11,7 +11,7 @@ Welcome to my GitHub profile! I am a **Physicist and Mathematician** graduated f
 ### 🚀 About Me
 * **Theoretical Foundation:** Strong background in advanced mathematics and physical phenomena modeling.
 * **Problem Solver:** I enjoy translating abstract concepts into functional code.
-* **Interests:** [Add your specific interests here, e.g., Data Science, Quantum Computing, Machine Learning, or Astrophysics]
+* **Interests:** Data Science, Quantum Computing, Machine Learning
 
 ### 🛠 Tech Stack
 * **Languages:** Python, Java, C++, Wolfram Mathematica
