@@ -39,9 +39,20 @@ I combine analytical rigor with a strategic business mindset to build AI models,
 > *"Mathematics is the language in which God has written the universe."* — **Galileo Galilei**
 
 ### 📫 How to reach me
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio.blackrose57.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luisdbg/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luis.jp2357@gmail.com)
+
+<p align="left">
+  <a href="https://portfolio.blackrose57.com/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-6366F1?style=for-the-badge" alt="Portfolio" height="36" />
+  </a>
+     
+  <a href="https://www.linkedin.com/in/luisdbg/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="36" />
+  </a>
+     
+  <a href="mailto:luis.jp2357@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="36" />
+  </a>
+</p>
 
 ---
 
